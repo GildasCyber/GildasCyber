@@ -3,7 +3,7 @@
 <!-- ========================================= -->
 
 <p align="center">
-  <img src="./assets/banner.png" width="100%" alt="GildasCyber Banner">
+  <img src="banner.png" width="100%" alt="GildasCyber Banner">
 </p>
 
 <h1 align="center">Hi 👋, I'm Gildas</h1>
