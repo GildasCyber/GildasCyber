@@ -1,215 +1,151 @@
-<!-- ========================================= -->
-<!--               BANNER HERE                -->
-<!-- ========================================= -->
+<div align="center">
 
-<p align="center">
-  <img src="banner.png" width="100%" alt="GildasCyber Banner">
-</p>
+<img src="banner.png" alt="Gildas Dabone - SOC Analyst Banner" width="100%"/>
 
-<h1 align="center">Hi 👋, I'm Gildas</h1>
+<br/>
 
-<h3 align="center">
-SOC Analyst • Threat Hunter • Blue Team
-</h3>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00F0FF&center=true&vCenter=true&width=600&lines=Securing+networks+one+packet+at+a+time;Detecting+%E2%80%A2+Analyzing+%E2%80%A2+Responding;Always+learning%2C+always+hunting." alt="Typing SVG" />
 
-<p align="center">
-<i>Detect. Hunt. Defend. Improve.</i>
-</p>
+<br/>
 
----
+![Profile Views](https://komarev.com/ghpvc/?username=GildasCyber&color=00F0FF&style=flat-square&label=PROFILE+VIEWS)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/gildas-dabone-pro)
+[![Gmail](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:gildasdpro@gmail.com)
 
-## 🛡️ About Me
+</div>
 
-Blue Team specialist focused on SOC operations, threat hunting, incident response, network security, and ethical hacking.
+<br/>
 
-I enjoy building resilient infrastructures, investigating threats, and developing practical cybersecurity projects that strengthen defensive capabilities.
-
-- 🔵 Blue Team & SOC Operations
-- 🔍 Threat Hunting & Incident Analysis
-- 🌐 Network & Wireless Security
-- ⚔️ Ethical Hacking & Pentesting
-- 📚 Continuous Learning & Research
-
----
-
-## 💼 Experience
-
-### 🛰️ SOC Analyst Intern — Telecel Faso *(2026–Present)*
-
-- Security monitoring and alert triage
-- Incident investigation and escalation
-- Threat hunting activities
-- Threat analysis and reporting
-- Security Onion, Suricata, Zeek, Wireshark, VirusTotal
-
-### 🌐 Network Administration Intern — Telecel Faso *(2024)*
-
-- Backbone monitoring and supervision
-- Enterprise Internet deployment
-- Network troubleshooting and maintenance
-- Technical interventions on network infrastructures
-
----
-
-## ⚡ Tech Stack
-
-### 🔵 Blue Team & SOC
-
-```text
-Security Onion • Wazuh • Elastic • Suricata • Snort
-Zeek • Wireshark • Kismet • OpenVAS • pfSense • Zabbix
+```bash
+guest@soc-terminal:~$ whoami
 ```
 
-### 🔴 Offensive Security
+> SOC Analyst at **Telecel Faso SA** 🇧🇫 | Currently completing a Bachelor's in Information Security at **Université Umet Burkina** (2022–2026) | Building skills in network defense, threat hunting and incident response — one alert at a time.
 
-```text
-Kali Linux • Parrot OS • Metasploit • Burp Suite
-Nmap • SQLMap • Hydra • John the Ripper • Hashcat
+<br/>
+
+## ```> system --status```
+
+<img align="right" width="320" src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" />
+
+```yaml
+role: SOC Analyst & Network Security Enthusiast
+focus: [Threat Detection, Incident Response, Network Defense]
+currently_learning: Cisco CyberOps Associate
+mindset: "Trust no packet. Verify everything."
 ```
 
-### 🌐 Networking
+- 🔭 Currently working as **SOC Analyst Intern** @ Telecel Faso SA
+- 🌱 Currently pursuing **Cisco CyberOps Associate** certification
+- 🛡️ Background in both **Blue Team** (SOC monitoring, IDS/IPS, SIEM) and **Red Team** (CTFs, pentesting basics)
+- 🏆 2nd Place — **ONEA AI Hackathon 2026** | 3rd Place — **Hack To Protect 2025**
+- ⚡ Fun fact: I build my own detection tools instead of just using off-the-shelf ones
 
-```text
-TCP/IP • DNS • DHCP • VPN • IDS/IPS
-3G & 4G Mobile Networks • GNS3 • Cisco Packet Tracer
-```
+<br clear="right"/>
 
-### 🖥️ Systems & Infrastructure
+## ```> tech --stack```
 
-```text
-Linux • Windows • Docker • Git
-GitHub Actions • VirtualBox • VMware
-```
+<div align="center">
 
-### 💻 Programming
+### 🛡️ Defensive Security
+![Suricata](https://img.shields.io/badge/Suricata-FF6C2C?style=for-the-badge&logo=suricata&logoColor=white)
+![Wazuh](https://img.shields.io/badge/Wazuh-1A2332?style=for-the-badge&logo=wazuh&logoColor=00FF88)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+![pfSense](https://img.shields.io/badge/pfSense-212121?style=for-the-badge&logo=pfsense&logoColor=00D4AA)
+![Zeek](https://img.shields.io/badge/Zeek-2D2D2D?style=for-the-badge)
+![Snort](https://img.shields.io/badge/Snort-FF3333?style=for-the-badge)
 
-```text
-Python • C • HTML/CSS/JS • MySQL • SQLite
-```
+### ⚔️ Offensive Security
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
+![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white)
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
+![Hydra](https://img.shields.io/badge/Hydra-000000?style=for-the-badge)
+![Hashcat](https://img.shields.io/badge/Hashcat-000000?style=for-the-badge&logo=hashcat&logoColor=00FF00)
 
----
+### 🖥️ Systems & Networking
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
+![VPN](https://img.shields.io/badge/OpenVPN-EA7E20?style=for-the-badge&logo=openvpn&logoColor=white)
+![Zabbix](https://img.shields.io/badge/Zabbix-D40000?style=for-the-badge&logo=zabbix&logoColor=white)
 
-## 🚀 Featured Projects
+### 💻 Languages & Databases
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
 
-### 📡 WIDS/WIPS with Kismet
+### 🧪 Practice Platforms
+![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=red)
+![Hack The Box](https://img.shields.io/badge/Hack_The_Box-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black)
 
-> Repository coming soon
+</div>
 
-Real-time wireless intrusion detection and prevention platform featuring:
+<br/>
 
-- Evil Twin detection
-- Rogue AP detection
-- Wi-Fi DoS detection
-- Telegram alerts
-- SOC dashboard visualization
-- Automated incident handling
+## ```> projects --featured```
 
-**Stack:**
+<table>
+<tr>
+<td width="50%" valign="top">
 
-```text
-Python • Flask • Kismet • Scapy • SQLite • Linux
-```
+### 🦟 WIDS/WIPS with Kismet
+Real-time Wi-Fi intrusion detection & response platform. Captures events via Kismet EventBus (WebSocket), correlates threats, and detects Evil Twin / Rogue AP / DoS attacks with live Telegram alerts and a SOC dashboard.
 
----
+`Python` `Kismet` `Flask` `SQLite` `Scapy`
 
-### 🔥 University Firewall Deployment with pfSense
+</td>
+<td width="50%" valign="top">
 
-Bachelor's thesis project involving:
+### 🧱 pfSense Network Firewall
+Bachelor's thesis project: design and deployment of a network security solution for a university network. Includes risk analysis, VLAN segmentation, IDS/IPS integration, and proxy configuration.
 
-- VLAN segmentation
-- IDS/IPS integration
-- Proxy services
-- Security architecture design
-- Risk assessment
-- Testing & validation
+`pfSense` `VLAN` `IDS/IPS`
 
----
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-### 📊 Multi-OS SIEM with Wazuh & Suricata
+### 📊 Multi-OS SIEM Infrastructure
+Centralized log collection from Windows & Linux environments using Wazuh and Suricata, with custom Kibana dashboards. Simulated brute-force, scanning and exploitation attacks to validate detection coverage.
 
-> Repository coming soon
+`Wazuh` `Suricata` `Kibana`
 
-- Centralized logging
-- Elastic dashboards
-- Attack simulations
-- Threat investigations
-- Incident analysis
+</td>
+<td width="50%" valign="top">
 
----
+### 🚨 IDS/IPS Deployment with Suricata
+Intrusion detection system on Linux with custom rule sets, tested against Nmap, Hydra and Metasploit. Switched to inline IPS mode using NFQUEUE to actively block live attacks.
 
-### 🛡️ Suricata IDS/IPS Implementation
+`Suricata` `NFQUEUE` `Linux`
 
-> Repository coming soon
+</td>
+</tr>
+</table>
 
-- Custom rules
-- NFQUEUE integration
-- Offensive testing
-- Alert analysis
-- IPS deployment
+<br/>
 
----
+## ```> achievements --list```
 
-## 📜 Certifications
+🥈 **2nd Place — ONEA AI Hackathon 2026**, Ouagadougou — Built *ONEA Energy Optimizer*, ranked 2nd among 100+ participants on AI-driven energy optimization
 
-- Cisco CyberOps Associate *(In Progress)*
-- Junior Cybersecurity Analyst Career Path *(Cisco)*
-- Network Defense *(Cisco)*
-- Introduction to Cybersecurity *(Cisco)*
+🥉 **3rd Place — Hack To Protect 2025** (4th edition), Ouagadougou — National individual ethical hacking competition organized by APCEN under Burkina Faso's Ministry of Digital Transition
 
-> Credly links will be added later.
+<br/>
 
----
+## ```> connect --with-me```
 
-## 🏆 Achievements
+<div align="center">
 
-### 🥈 Hackathon ONEA IA 2026
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/gildas-dabone-pro)
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gildasdpro@gmail.com)
 
-**2nd Place**
+<br/>
 
-Project: **ONEA Energy Optimizer**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:00F0FF,100:9D00FF&height=120&section=footer"/>
 
-Ranked among more than 100 participants.
-
----
-
-### 🥉 Hack To Protect 2025 (4th Edition)
-
-**3rd Place**
-
-Individual ethical hacking competition organized by APCEN.
-
----
-
-## 🌱 Learning & Interests
-
-- Threat Hunting
-- DFIR
-- Wireless Security
-- Mobile Network Security
-- AI for Cybersecurity
-- CTF Competitions
-- Cybersecurity Research
-
----
-
-## 📫 Connect With Me
-
-📧 **Email:**  
-gildasdpro@gmail.com
-
-💼 **LinkedIn:**  
-https://linkedin.com/in/gildas-dabone-pro
-
-🎯 **TryHackMe:** *(coming soon)*
-
-🧩 **Hack The Box:** *(coming soon)*
-
-🏅 **Root-Me:** *(coming soon)*
-
-📜 **Credly:** *(coming soon)*
-
----
-
-<p align="center">
-<b>Detect. Hunt. Defend. Improve.</b>
-</p>
+</div>
