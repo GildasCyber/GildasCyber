@@ -10,7 +10,6 @@
 
 <br/><br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=GildasCyber&color=00FF41&style=for-the-badge&label=PROFILE+VIEWS)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/gildas-dabone-pro)
 [![Gmail](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gildasdpro@gmail.com)
 
