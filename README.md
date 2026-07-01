@@ -26,7 +26,7 @@
 guest@soc-terminal:~$ whoami
 ```
 
-> SOC Analyst • Threat Hunter • Blue Team 🇧🇫 | Passionate about network defense, incident response and ethical hacking — Detect. Hunt. Defend. Improve.
+> SOC Analyst • Threat Hunter • Blue Team | Passionate about network defense, incident response and ethical hacking — Detect. Hunt. Defend. Improve.
 
 </td>
 <td width="40%" valign="top" align="center">
@@ -58,7 +58,7 @@ mindset: "Detect. Hunt. Defend. Improve."
 
 - 🛡️ **Blue Team** — SOC monitoring, IDS/IPS, SIEM, threat hunting, incident response
 - 🔍 **Threat Hunting** — Proactive anomaly detection, IOC analysis, network forensics
-- ⚔️ **Ethical Hacking** — Penetration testing basics, CTF competitor (TryHackMe / HackTheBox / Root-Me)
+- ⚔️ **Ethical Hacking** — Penetration testing, CTF competitor (TryHackMe / HackTheBox / Root-Me)
 - 🌱 Currently pursuing **Cisco CyberOps Associate** certification
 - 🏆 2nd Place — **ONEA AI Hackathon 2026** | 3rd Place — **Hack To Protect 2025**
 - ⚡ Fun fact: I build my own detection tools instead of just using off-the-shelf ones
@@ -162,10 +162,10 @@ Centralized log collection from Windows & Linux environments using Wazuh and Sur
 </td>
 <td width="50%" valign="top">
 
-### 🔐 VPN Client-to-Site with OpenVPN & pfSense 
-Deployment of a secure VPN tunnel giving remote users access to the internal network via pfSense. Includes OpenVPN server config (ports, certificates, DHCP VPN), certificate generation, Windows client setup, and connectivity tests (ping, SSH, internal web services).
+### 🛡️ Suricata IDS/IPS Implementation
+Deployment of an intrusion detection and prevention system using Suricata on Linux. Includes custom detection rules, NFQUEUE integration for inline IPS mode, attack simulations, and in-depth alert analysis to improve threat visibility and response capabilities.
 
-`OpenVPN` `pfSense` `PKI` `Windows`
+`Suricata` `Linux` `NFQUEUE` `Nmap` `Hydra` `Metasploit`
 
 </td>
 </tr>
