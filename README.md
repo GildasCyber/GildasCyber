@@ -6,11 +6,10 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&width=700&lines=root%40soc%3A~%23+whoami;%5B%2B%5D+SOC+Analyst+%7C+Pentester+%7C+Blue+%26+Red+Team;%5B%2B%5D+Detecting+threats+in+real+time...;%5B%2B%5D+Breaking+things+to+make+them+stronger...;%5B%2B%5D+Status%3A+ALWAYS+LEARNING" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=00F0FF&center=true&vCenter=true&width=700&lines=root%40soc%3A~%23+whoami;%5B%2B%5D+SOC+Analyst+%7C+Pentester+%7C+Blue+%26+Red+Team;%5B%2B%5D+Detecting+threats+in+real+time...;%5B%2B%5D+Breaking+things+to+make+them+stronger...;%5B%2B%5D+Status%3A+ALWAYS+LEARNING" alt="Typing SVG" />
 
 <br/><br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=GildasCyber&color=00F0FF&style=for-the-badge&label=PROFILE+VIEWS)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/gildas-dabone-pro)
 [![Gmail](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gildasdpro@gmail.com)
 
@@ -26,7 +25,7 @@
 guest@soc-terminal:~$ whoami
 ```
 
-> SOC Analyst • Pentester • Blue & Red Team | Passionate about network defense, threat hunting and offensive security — one packet at a time.
+> SOC Analyst • Pentester • Blue & Red Team | Passionate about network defense, threat hunting and offensive security — Detect. Hunt. Defend. Improve.
 
 </td>
 <td width="40%" valign="top" align="center">
@@ -93,7 +92,7 @@ mindset: "Trust no packet. Verify everything."
 
 ### 💻 Languages & Databases
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -110,110 +109,44 @@ mindset: "Trust no packet. Verify everything."
 
 ## ```> projects --featured```
 
-<div align="center">
-
 <table>
 <tr>
 <td width="50%" valign="top">
 
-<div align="center">
+### 🦟 WIDS/WIPS with Kismet
+Real-time Wi-Fi intrusion detection & response platform. Captures events via Kismet EventBus (WebSocket), correlates threats, and detects Evil Twin / Rogue AP / DoS attacks with live Telegram alerts and a SOC dashboard.
 
-![Blue Team](https://img.shields.io/badge/🛡️_BLUE_TEAM-00FF41?style=flat-square&labelColor=0d1117)
-
-</div>
-
-**🦟 WIDS/WIPS — Wi-Fi Threat Detection**
-
-```
-STATUS  ████████░░ IN PROGRESS 🔄
-TYPE    Defensive | Detection & Response
-```
-
-Real-time Wi-Fi IDS/IPS built from scratch. Captures events via **Kismet EventBus** (WebSocket), correlates threats, detects **Evil Twin / Rogue AP / DoS**. Live alerts via Telegram + SOC dashboard.
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-07405E?style=flat-square&logo=sqlite&logoColor=white)
-![Kismet](https://img.shields.io/badge/Kismet-00B4D8?style=flat-square)
-![Scapy](https://img.shields.io/badge/Scapy-306998?style=flat-square)
+`Python` `Kismet` `Flask` `SQLite` `Scapy`
 
 </td>
 <td width="50%" valign="top">
 
-<div align="center">
+### 🧱 pfSense Network Firewall
+Design and deployment of a complete network security solution. Includes risk analysis, VLAN segmentation, IDS/IPS integration, and proxy configuration.
 
-![Blue Team](https://img.shields.io/badge/🛡️_BLUE_TEAM-00FF41?style=flat-square&labelColor=0d1117)
-
-</div>
-
-**🧱 Network Firewall — pfSense Deployment**
-
-```
-STATUS  ██████████ COMPLETED ✅
-TYPE    Defensive | Network Security
-```
-
-Full network security solution design & deployment. Risk analysis, **VLAN segmentation**, IDS/IPS integration, proxy configuration.
-
-![pfSense](https://img.shields.io/badge/pfSense-212121?style=flat-square&logo=pfsense&logoColor=00D4AA)
-![Suricata](https://img.shields.io/badge/Suricata-FF6C2C?style=flat-square)
-![VLAN](https://img.shields.io/badge/VLAN-1A1A2E?style=flat-square)
-![IDS/IPS](https://img.shields.io/badge/IDS%2FIPS-red?style=flat-square)
+`pfSense` `VLAN` `IDS/IPS`
 
 </td>
 </tr>
-
 <tr>
 <td width="50%" valign="top">
 
-<div align="center">
+### 📊 Multi-OS SIEM Infrastructure
+Centralized log collection from Windows & Linux environments using Wazuh and Suricata, with custom Kibana dashboards. Simulated brute-force, scanning and exploitation attacks to validate detection coverage.
 
-![Mixed](https://img.shields.io/badge/🔵_BLUE_+_🔴_RED-9D00FF?style=flat-square&labelColor=0d1117)
-
-</div>
-
-**📊 Multi-OS SIEM Infrastructure**
-
-```
-STATUS  ██████████ COMPLETED ✅
-TYPE    Defensive | Detection Lab
-```
-
-Centralized log collection from **Windows & Linux** with Wazuh + Suricata. Custom Kibana dashboards. Simulated **brute-force / scan / exploitation** attacks to validate detection coverage.
-
-![Wazuh](https://img.shields.io/badge/Wazuh-1A2332?style=flat-square)
-![Suricata](https://img.shields.io/badge/Suricata-FF6C2C?style=flat-square)
-![Kibana](https://img.shields.io/badge/Kibana-005571?style=flat-square&logo=kibana&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+`Wazuh` `Suricata` `Kibana`
 
 </td>
 <td width="50%" valign="top">
 
-<div align="center">
+### 🔐 VPN Client-to-Site with OpenVPN & pfSense *(2025)*
+Deployment of a secure VPN tunnel giving remote users access to the internal network via pfSense. Includes OpenVPN server config (ports, certificates, DHCP VPN), certificate generation, Windows client setup, and connectivity tests (ping, SSH, internal web services).
 
-![Blue Team](https://img.shields.io/badge/🛡️_BLUE_TEAM-00FF41?style=flat-square&labelColor=0d1117)
-
-</div>
-
-**🔐 VPN Client-to-Site — OpenVPN & pfSense**
-
-```
-STATUS  ██████████ COMPLETED ✅
-TYPE    Network Security | Tunneling
-```
-
-Secure VPN tunnel for remote internal network access via pfSense. **OpenVPN server config** (ports, certs, DHCP VPN), certificate generation, Windows client setup, connectivity tests (ping, SSH, web services).
-
-![OpenVPN](https://img.shields.io/badge/OpenVPN-EA7E20?style=flat-square&logo=openvpn&logoColor=white)
-![pfSense](https://img.shields.io/badge/pfSense-212121?style=flat-square&logo=pfsense&logoColor=00D4AA)
-![PKI](https://img.shields.io/badge/PKI%2FCerts-00FF41?style=flat-square)
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square)
+`OpenVPN` `pfSense` `PKI` `Windows`
 
 </td>
 </tr>
 </table>
-
-</div>
 
 <br/>
 
