@@ -135,7 +135,7 @@ mindset: "Detect. Hunt. Defend. Improve."
 <tr>
 <td width="50%" valign="top">
 
-### 🦟 WIDS/WIPS with Kismet
+### 🦟 [WIDS/WIPS with Kismet](https://github.com/GildasCyber/WIPS-KISMET)
 Real-time Wi-Fi intrusion detection & response platform. Captures events via Kismet EventBus (WebSocket), correlates threats, and detects Evil Twin / Rogue AP / DoS attacks with live Telegram alerts and a SOC dashboard.
 
 `Python` `Kismet` `Flask` `SQLite` `Scapy`
