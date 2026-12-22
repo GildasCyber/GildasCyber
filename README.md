@@ -54,7 +54,6 @@ mindset: "Detect. Hunt. Defend. Improve."
 - 🛡️ **Blue Team** — SOC monitoring, IDS/IPS, SIEM, threat hunting, incident response
 - 🔍 **Threat Hunting** — Proactive anomaly detection, IOC analysis, network forensics
 - ⚔️ **Ethical Hacking** — Penetration testing, CTF competitor (TryHackMe / HackTheBox / Root-Me)
-- ⚡ Fun fact: I build my own detection tools instead of just using off-the-shelf ones
 
 <br clear="right"/>
 
