@@ -10,9 +10,6 @@
 
 <br/><br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/gildas-dabone-pro)
-[![Gmail](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gildasdpro@gmail.com)
-
 </div>
 
 <br/>
@@ -51,15 +48,12 @@ focus:
   - Incident Response
   - Network Security
   - Ethical Hacking
-currently_learning: Cisco CyberOps Associate
 mindset: "Detect. Hunt. Defend. Improve."
 ```
 
 - 🛡️ **Blue Team** — SOC monitoring, IDS/IPS, SIEM, threat hunting, incident response
 - 🔍 **Threat Hunting** — Proactive anomaly detection, IOC analysis, network forensics
 - ⚔️ **Ethical Hacking** — Penetration testing, CTF competitor (TryHackMe / HackTheBox / Root-Me)
-- 🌱 Currently pursuing **Cisco CyberOps Associate** certification
-- 🏆 2nd Place — **ONEA AI Hackathon 2026** | 3rd Place — **Hack To Protect 2025**
 - ⚡ Fun fact: I build my own detection tools instead of just using off-the-shelf ones
 
 <br clear="right"/>
@@ -103,7 +97,6 @@ mindset: "Detect. Hunt. Defend. Improve."
 ![Zabbix](https://img.shields.io/badge/Zabbix-D40000?style=for-the-badge)
 
 ### 🌐 Networking
-![GNS3](https://img.shields.io/badge/GNS3-00ADEF?style=for-the-badge)
 ![Cisco Packet Tracer](https://img.shields.io/badge/Cisco_Packet_Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
 ![TCP/IP](https://img.shields.io/badge/TCP%2FIP-0A66C2?style=for-the-badge)
 ![VPN](https://img.shields.io/badge/VPN-00FF41?style=for-the-badge)
@@ -172,23 +165,12 @@ Deployment of an intrusion detection and prevention system using Suricata on Lin
 
 <br/>
 
-
-## ```> achievements --list```
-
-🥈 **[2nd Place — ONEA AI Hackathon 2026](https://www.linkedin.com/posts/gildas-dabone-pro_onea-hackathon-artificialintelligence-activity-7467107810246406144-iT2x)**, Ouagadougou — Built *ONEA Energy Optimizer*, ranked 2nd among 100+ participants on AI-driven energy optimization
-
-🥉 **[3rd Place — Hack To Protect 2025](https://www.linkedin.com/posts/gildas-dabone-pro_hacktoprotect-hackingaezthique-cybersaezcuritaez-activity-7370079861887041537-o7vw?utm_source=share&utm_medium=member_android&rcm=ACoAAEtx28ABJOnnhLCCI1E6YlJDaPcc6KxfV-Q)** (4th edition), Ouagadougou — National individual ethical hacking competition organized by APCEN under the Ministry of Digital Transition
-
 <br/>
 
 
 ## ```> connect --with-me```
 
 <div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/gildas-dabone-pro)
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gildasdpro@gmail.com)
-
 <br/>
 
 ```
